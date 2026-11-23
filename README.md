@@ -1,5 +1,17 @@
 # X + Telegram Radar
 
+Optional source collection, analysis and human review in a self-hosted workspace.
+
+| At a glance | |
+| --- | --- |
+| Interface | Next.js dashboard and supported Chrome extension |
+| Backend | FastAPI, Redis and PostgreSQL/pgvector |
+| Additional components | Neo4j relationship analysis and ClickHouse archive |
+| Status | Public beta; fixture-based and isolated-service checks |
+| Start here | [Deployment and configuration](DEPLOY.md) · [Frontend](frontend/README.md) · [Browser extension](extension/README.md) |
+
+[Setup](#supported-setup) · [Data flow](#data-flow) · [Access](#access-and-browser-extension) · [Verification](#development-and-verification)
+
 **Public beta — v0.1.0-beta.2.** A self-hosted interface for optional collection, analysis, analyst review, and alerts from X and Telegram sources. The stack uses FastAPI, Redis, PostgreSQL/pgvector, Neo4j, ClickHouse, and Next.js. Source collection, SIEM export, and public blockchain lookups are disabled by default.
 
 This beta has been checked with local fixtures and isolated Docker services. Live social accounts, real user data, production migration, and a public deployment have not been verified. Analysis results require human review; they are not confirmed threat findings.
